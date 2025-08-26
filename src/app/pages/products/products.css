@@ -1,0 +1,11 @@
+.productos
+{
+  display: flex;
+  flex-flow: row wrap;
+}
+.producto
+{
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 25%;
+}
